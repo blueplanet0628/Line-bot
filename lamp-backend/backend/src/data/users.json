@@ -1,0 +1,276 @@
+[{
+  "_id": {
+    "$oid": "67a21a365d06fec6167bace0"
+  },
+  "email": "fullstack804@gmail.com",
+  "password": "$2a$10$GYWSeCD8XM50esTXxvIYtufhpI/lQJKoNBKQz0YxqYCPL9FRuqcuC",
+  "fullName": "Erick Tejada",
+  "zipcode": "111801",
+  "updatedDate": {
+    "$date": "2025-02-04T13:46:30.907Z"
+  },
+  "__v": 0,
+  "role": "customer",
+  "mailVerified": true,
+  "recoveryPasscode": "4185fe80f99233f97539461f",
+  "status": "有効",
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  }
+},
+{
+  "_id": {
+    "$oid": "67b32016f0c13618fc8e07b6"
+  },
+  "email": "fullstack803@gmail.com",
+  "password": "$2a$10$JOQJ6vc5QJeYHfTe.uRnZO5Oa/bUp1nEUFjguK8tlxEheFkNvDGvq",
+  "fullName": "R",
+  "zipcode": "1231",
+  "updatedDate": {
+    "$date": "2025-02-17T11:40:06.047Z"
+  },
+  "__v": 0,
+  "role": "admin"
+},
+{
+  "_id": {
+    "$oid": "67b6826a0e216c34457e22d1"
+  },
+  "fullName": "John Doe",
+  "email": "john@example.com",
+  "password": "$2a$10$K4l4QRAM8Wjz6hdkkvSLHuSeZ8MPK5M8D3PQ/sT5beGU8UEvY4G..",
+  "phone": "123456",
+  "updatedDate": {
+    "$date": "2025-02-20T01:16:26.949Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b6f75a6463bd4887360a38"
+  },
+  "userName": "test",
+  "companyName": "test",
+  "email": "test@gmail.com",
+  "password": "$2a$10$8SYghHoaaLDaa6mL8Hseuu6aIT6DZ2HJzVG9TPBx.e1fXuSeh5Vg.",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 12,
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T09:35:22.264Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b6f89f6463bd4887360a40"
+  },
+  "userName": "aaa",
+  "companyName": "aaa",
+  "email": "aaa@gmail.com",
+  "password": "$2a$10$FnN4t1WpaDAmlSPOS6ws2.gIAJpFLiFTcoFYU.n2qSwr/iCj9tESG",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 12,
+  "planId": {
+    "$oid": "67b6f16e773add2fd88cc81e"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T09:40:47.484Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b6f9d86463bd4887360a78"
+  },
+  "userName": "aaa",
+  "companyName": "aaa",
+  "email": "aaass@gmail.com",
+  "password": "$2a$10$UdMH0DY3l0t70nS4kbqTMuMWFZtd.IKc3M/NWoOekC6I5jz2K1m22",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 12,
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T09:46:00.257Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b6f9ed6463bd4887360a7c"
+  },
+  "userName": "aaa",
+  "companyName": "aaa",
+  "email": "aaasss@gmail.com",
+  "password": "$2a$10$ehBytWk9pmsymkEPNrEUb.uV3PVLfvR9vCWXem74Iji6aXbSHJ03q",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 12,
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T09:46:21.867Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b7063d490a5c9d855ce100"
+  },
+  "userName": "r",
+  "companyName": "r",
+  "email": "r@g",
+  "password": "$2a$10$UiHbw/qCMl6vAzMBaN4QJuH2z8bO26aFzFEku8yvoe2yKtLXkU9Oa",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 22,
+  "planId": {
+    "$oid": "67b6f16e773add2fd88cc81e"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T10:38:53.147Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b707d5490a5c9d855ce128"
+  },
+  "userName": "ere",
+  "companyName": "er",
+  "email": "er@ss",
+  "password": "$2a$10$IuTOCrri3x3sdr6lvdQJOe7Fq28q8Rcyo51E7Klj4nFuQNqneVgt.",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 123,
+  "planId": {
+    "$oid": "67b6f16e773add2fd88cc81e"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T10:45:41.397Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b71116490a5c9d855ce144"
+  },
+  "userName": "sss",
+  "companyName": "ssss",
+  "email": "sss",
+  "password": "$2a$10$98M/ntTDBrHGX7Z/UH1lUO4ZzNI.ckuA/p25hhflVujdNrEgUQjem",
+  "role": "customer",
+  "phone": "234",
+  "storeCount": 23,
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T11:25:10.408Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b71180490a5c9d855ce148"
+  },
+  "userName": "rrr",
+  "companyName": "rrr",
+  "email": "rrr",
+  "password": "$2a$10$yxFx3gH6glh8BH9idfwbyunM5toctgec4t7aWvO7f.sYD8204voMi",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 123,
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T11:26:56.426Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b712f5490a5c9d855ce152"
+  },
+  "userName": "tes",
+  "companyName": "tes",
+  "email": "tes@g",
+  "password": "$2a$10$PI7odC3rmssodfATEsuN2.T7G3h/7ZetdOC4Swn94jfh4eeheXxQm",
+  "role": "customer",
+  "phone": "1",
+  "storeCount": 1,
+  "planId": {
+    "$oid": "67b6f16e773add2fd88cc81e"
+  },
+  "updatedDate": {
+    "$date": "2025-02-20T11:33:09.631Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b7d6f8490a5c9d855ce1a4"
+  },
+  "userName": "234",
+  "companyName": "123",
+  "email": "1111@gmail.com",
+  "password": "$2a$10$Nd5XvlJhEc3STOhIsk2SZe1Vz6o/sO5yrpRA2n7WQfxPQI3x62l1C",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 123,
+  "planId": {
+    "$oid": "67b6f122773add2fd88cc816"
+  },
+  "updatedDate": {
+    "$date": "2025-02-21T01:29:28.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b80ad1ff5b289a14d8bec2"
+  },
+  "userName": "wrewre",
+  "companyName": "wrewr",
+  "email": "werwe@gmail.com",
+  "password": "$2a$10$0XxLgo0e2oK.1QRnvCzZ5OMHaJziSW3503e7zeMKkITycaS1g6I8G",
+  "role": "customer",
+  "phone": "123",
+  "storeCount": 12,
+  "planId": {
+    "$oid": "67b6f16e773add2fd88cc81e"
+  },
+  "updatedDate": {
+    "$date": "2025-02-21T05:10:41.376Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67b80b1d6ac43849731d052b"
+  },
+  "userName": "wrew",
+  "companyName": "wer",
+  "email": "werw@g",
+  "password": "$2a$10$z9R3WQypNwY.74z.61LBGuS5A/ikRhZ2DibG4Me3Us2OzRv1Neuye",
+  "status": "",
+  "role": "customer",
+  "phone": "234",
+  "storeCount": 2342,
+  "planId": {
+    "$oid": "67b6f16e773add2fd88cc81e"
+  },
+  "updatedDate": {
+    "$date": "2025-02-21T05:11:57.429Z"
+  },
+  "__v": 0
+}]

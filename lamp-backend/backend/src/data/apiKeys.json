@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "67d7de000d4a482c870b87de"
+  },
+  "createdDate": "2024/02/04",
+  "lastUpdatedDate": "2025/02/06",
+  "name": "開発環境用キー\t",
+  "status": true,
+  "token": ""
+}]

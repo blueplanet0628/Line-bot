@@ -1,0 +1,12 @@
+[
+    {
+        "_id": {
+            "$oid": "67d796b60d4a482c870b87a6"
+        },
+        "twoFactorAuth": true,
+        "sessionTimeout": 10,
+        "ipLimitation": ["192.168.1.0/24", "10.0.0.0/8"],
+        "encodingSetting": "TLS 1.2以上",
+        "dataEncoding": true
+    }
+]

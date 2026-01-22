@@ -1,0 +1,13 @@
+[
+    {
+        "_id": {
+            "$oid": "67d796b60d4a482c870b87a6"
+        },
+        "serviceName": "MEOツール",
+        "maintainMode": false,
+        "registerLimitation": true,
+        "passwordPolicy": "8文字以上、英数字混在必須",
+        "logLastPeriod": "90日",
+        "autoBackupCycle": "毎日"
+    }
+]

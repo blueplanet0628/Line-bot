@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "67da42bb0d4a482c870b87fe"
+  },
+  "description": "Manage and respond to reviews",
+  "name": "reviewManagement"
+},
+{
+  "_id": {
+    "$oid": "67da42f40d4a482c870b87ff"
+  },
+  "description": "Manage LINE bot settings and interactions",
+  "name": "lineBotManagement"
+},
+{
+  "_id": {
+    "$oid": "67da430f0d4a482c870b8800"
+  },
+  "description": "Monitor and analyze business ranking",
+  "name": "rankingManagement"
+}]

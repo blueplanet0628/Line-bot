@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "67d7dcfc0d4a482c870b87d9"
+  },
+  "rateLimit": 2,
+  "accountRegister": true,
+  "backupFinish": true,
+  "errorOccur": true,
+  "normalReport": true,
+  "webhookUrl": ""
+}]

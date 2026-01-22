@@ -1,0 +1,12 @@
+[
+    {
+        "_id": {
+            "$oid": "67d796b60d4a482c870b87a6"
+        },
+        "autoBackupCycle": "毎日",
+        "time": "03:00",
+        "logDataClean": "90日",
+        "analysisDataClean": "180日",
+        "backupClean": "30日"
+    }
+]

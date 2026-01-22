@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ご来店アンケート</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: #e6ecf0;
+            font-family: 'Segoe UI', 'Meiryo', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 420px;
+            margin: 40px auto;
+            padding: 0 10px;
+        }
+        .bubble {
+            background: #fff;
+            border-radius: 18px;
+            padding: 16px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+        .survey-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+            overflow: hidden;
+        }
+        .survey-header {
+            background: #333;
+            color: #fff;
+            padding: 10px 16px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .survey-body {
+            padding: 18px 16px 16px 16px;
+        }
+        .question {
+            margin-bottom: 18px;
+        }
+        .question-title {
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .emoji-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 4px;
+        }
+        .emoji {
+            font-size: 1.7em;
+            cursor: pointer;
+            transition: transform 0.1s;
+        }
+        .emoji.selected {
+            transform: scale(1.2);
+            filter: drop-shadow(0 0 2px #27ae60);
+        }
+        .yesno-row {
+            display: flex;
+            gap: 16px;
+        }
+        .yesno-btn {
+            flex: 1;
+            padding: 8px 0;
+            border: none;
+            border-radius: 6px;
+            background: #f5f5f5;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+        .yesno-btn.selected, .yesno-btn:active {
+            background: #27ae60;
+            color: #fff;
+        }
+        textarea {
+            width: 100%;
+            min-height: 60px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            padding: 8px;
+            font-size: 1em;
+            resize: vertical;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="bubble">
+            アンケートにご協力ください ご意見をお聞かせください。
+        </div>
+        <form class="survey-card">
+            <div class="survey-header">ご来店アンケート</div>
+            <div class="survey-body">
+                <div class="question">
+                    <div class="question-title">Q1. 本日の接客はいかがでしたか？</div>
+                    <div class="emoji-row" id="q1-emojis">
+                        <span class="emoji" data-value="5">😊</span>
+                        <span class="emoji" data-value="4">🙂</span>
+                        <span class="emoji" data-value="3">😐</span>
+                        <span class="emoji" data-value="2">🙁</span>
+                        <span class="emoji" data-value="1">😡</span>
+                    </div>
+                </div>
+                <div class="question">
+                    <div class="question-title">Q2. また来店したいと思いますか？</div>
+                    <div class="yesno-row" id="q2-yesno">
+                        <button type="button" class="yesno-btn" data-value="yes">はい</button>
+                        <button type="button" class="yesno-btn" data-value="no">いいえ</button>
+                    </div>
+                </div>
+                <div class="question">
+                    <div class="question-title">Q3. ご意見・ご要望をお聞かせください</div>
+                    <textarea name="comment" placeholder="ご自由にご記入ください"></textarea>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script>
+        // Emoji selection
+        document.querySelectorAll('#q1-emojis .emoji').forEach(el => {
+            el.addEventListener('click', function() {
+                document.querySelectorAll('#q1-emojis .emoji').forEach(e => e.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+        // Yes/No selection
+        document.querySelectorAll('#q2-yesno .yesno-btn').forEach(el => {
+            el.addEventListener('click', function() {
+                document.querySelectorAll('#q2-yesno .yesno-btn').forEach(e => e.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+    </script>
+</body>
+</html> 
